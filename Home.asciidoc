@@ -1,0 +1,4 @@
+Welcome to the Build-A-Cell liposome wiki!
+
+These pages should be used to collect information about a common protocol for building liposomes.  Eventually this protocol will become "code" that we can manage as an open source protocol.
+
